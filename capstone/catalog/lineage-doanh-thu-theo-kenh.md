@@ -39,7 +39,7 @@ Nếu `thanh_toan` đổi, bốn bộ dữ liệu phía sau bị ảnh hưởng:
 
 Đổi tên/kiểu cột có thể làm truy vấn lỗi; đổi ý nghĩa, đơn vị hoặc cách lọc có thể làm kết quả khác dù truy vấn vẫn chạy. Tác động cụ thể phụ thuộc trường và phép biến đổi, không mặc nhiên làm mọi chỉ số thay đổi.
 
-**Người phải được báo trước:** (chưa chốt theo Catalog chính thức). Theo Catalog tham chiếu, owner liên quan là Giám đốc Tài chính và Giám đốc Marketing. Steward theo dõi định nghĩa/chất lượng; Data Engineering và nhóm Phân tích kinh doanh phối hợp xử lý; Tài chính và Marketing là bên sử dụng. Các vai này không thay thế trách nhiệm của Data Owner.
+**Người phải được báo trước:** Giám đốc Tài chính (Owner `thanh_toan`, `stg_thanh_toan`, `doanh_thu_theo_kenh`, `dashboard_doanh_thu`) và Giám đốc Marketing (Owner `phan_bo_ngan_sach`); phối hợp cùng Chuyên viên Quản trị dữ liệu Tài chính/Marketing, Data Engineering và Nhóm Phân tích kinh doanh. Các vai này không thay thế trách nhiệm của Data Owner.
 
 ## Kết quả của mảng kỹ thuật
 
