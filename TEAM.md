@@ -30,6 +30,11 @@ Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (đ
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
+### @BSFactor
+
+- **Phần tôi đã đóng góp:** Tôi phụ trách mục 1 và 2 của Ca 3. Với sự hỗ trợ của AI, tôi rà soát điểm chặn và quy tắc kiểm tra cho bốn nhóm lỗi dữ liệu, làm rõ khái niệm nguồn sự thật theo từng trường và soạn bản nháp hai thuật ngữ “Chuyến hoàn thành” và “Doanh thu theo kênh” để nhóm duyệt. Tôi gửi hai phần này qua [PR #1](https://github.com/Nguyenvantung04/K5-L3-Track5-DAY03-GI-MetadataCatalog/pull/1).
+- **Điều tôi học được:** Một thuật ngữ dùng chung cần nêu rõ sự kiện, mốc và khoảng thời gian, cùng hệ thống nguồn để người khác tính lại được. Khi nhiều hệ thống lưu cùng một trường, cần xác định nguồn có thẩm quyền cho trường đó trước khi tổng hợp bản ghi vàng.
+
 ### @phamtuan2xx3-alt
 
 - **Phần tôi đã đóng góp:** Tôi phụ trách Mục 4 Ca 3 về năm cam kết Data Contract, xây dựng bản nháp hợp đồng dữ liệu `chuyen_di` và quy tắc golden record tài xế với sự hỗ trợ của AI. Nội dung gồm ngưỡng chất lượng và cách đo, thông báo thay đổi, chọn nguồn khi dữ liệu mâu thuẫn và xử lý bản ghi trùng; các đề xuất đang chờ nhóm duyệt.
