@@ -55,4 +55,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp:** Tôi đã đối chiếu và chốt bốn quyết định cho Mục 3 Ca 3 về Nguyễn Văn An: ưu tiên nguồn hồ sơ cho họ tên và biển số nhưng không khẳng định đã kiểm giấy tờ; chưa chốt số điện thoại; coi nguồn quản lý tài khoản nhận tiền là đề xuất do đề bài thiếu dữ liệu. Nội dung này đã được tôi xác nhận trong phiên làm bài và cập nhật đúng Mục 3, không sửa Mục 1, 2, 4. Phần lineage có bản nháp được AI hỗ trợ đọc SQL, sắp xếp bằng chứng và kiểm tra; tôi chưa xác nhận đã tự điều tra lỗi hoặc duyệt toàn bộ bản nháp đó.
 - **Điều tôi học được:** Nhận ra tầm quan trọng của việc kiểm chứng bằng chứng trước khi chốt nguồn sự thật và tách bạch lineage kỹ thuật với lineage nghiệp vụ.
 
+### @Nguyenvantung04
+
+- **Phần tôi đã đóng góp:** Điều phối tổng hợp bài nhóm trên fork, hoàn thiện bảng chấm quan sát viên trong `ngay-03/lab-catalog.md`, cập nhật bảng mức trưởng thành governance (`capstone/van-hanh/muc-truong-thanh.md`), gộp các Pull Request của thành viên, hoàn thiện đủ 11 thuật ngữ trong `capstone/thuat-ngu.md` và chạy `labkit` kiểm tra đạt chuẩn cả hai mốc.
+- **Điều tôi học được:** Hiểu cách kết hợp catalog, thuật ngữ chuẩn (đủ sự kiện, khoảng thời gian, nguồn), lineage và data contract để truy vết lỗi dữ liệu (`HK02`, `nghin_VND`) và kiểm chứng chất lượng trước khi đưa vào báo cáo.
+
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
