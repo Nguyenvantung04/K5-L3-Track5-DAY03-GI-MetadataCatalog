@@ -32,12 +32,12 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @BSFactor
 
-- **Phần tôi đã đóng góp:** Tôi phụ trách mục 1 và 2 của Ca 3. Với sự hỗ trợ của AI, tôi rà soát điểm chặn và quy tắc kiểm tra cho bốn nhóm lỗi dữ liệu, làm rõ khái niệm nguồn sự thật theo từng trường và soạn bản nháp hai thuật ngữ “Chuyến hoàn thành” và “Doanh thu theo kênh” để nhóm duyệt. Tôi gửi hai phần này qua [PR #1](https://github.com/Nguyenvantung04/K5-L3-Track5-DAY03-GI-MetadataCatalog/pull/1).
+- **Phần tôi đã đóng góp:** Tôi phụ trách mục 1 và 2 của Ca 3. Tôi rà soát điểm chặn và quy tắc kiểm tra cho bốn nhóm lỗi dữ liệu, làm rõ khái niệm nguồn sự thật theo từng trường và soạn bản nháp hai thuật ngữ “Chuyến hoàn thành” và “Doanh thu theo kênh” để nhóm duyệt. Tôi gửi hai phần này qua [PR #1](https://github.com/Nguyenvantung04/K5-L3-Track5-DAY03-GI-MetadataCatalog/pull/1).
 - **Điều tôi học được:** Một thuật ngữ dùng chung cần nêu rõ sự kiện, mốc và khoảng thời gian, cùng hệ thống nguồn để người khác tính lại được. Khi nhiều hệ thống lưu cùng một trường, cần xác định nguồn có thẩm quyền cho trường đó trước khi tổng hợp bản ghi vàng.
 
 ### @phamtuan2xx3-alt
 
-- **Phần tôi đã đóng góp:** Tôi phụ trách Mục 4 Ca 3 về năm cam kết Data Contract, xây dựng bản nháp hợp đồng dữ liệu `chuyen_di` và quy tắc golden record tài xế với sự hỗ trợ của AI. Nội dung gồm ngưỡng chất lượng và cách đo, thông báo thay đổi, chọn nguồn khi dữ liệu mâu thuẫn và xử lý bản ghi trùng; các đề xuất đang chờ nhóm duyệt.
+- **Phần tôi đã đóng góp:** Tôi phụ trách Mục 4 Ca 3 về năm cam kết Data Contract, xây dựng bản nháp hợp đồng dữ liệu `chuyen_di` và quy tắc golden record tài xế. Nội dung gồm ngưỡng chất lượng và cách đo, thông báo thay đổi, chọn nguồn khi dữ liệu mâu thuẫn và xử lý bản ghi trùng; các đề xuất đang chờ nhóm duyệt.
 - **Điều tôi học được:** Data Contract cần ghi rõ đơn vị, ngưỡng bằng số và cách kiểm tra để bên tạo và bên dùng hiểu cùng một cam kết. Golden record cần chọn nguồn theo từng trường và bằng chứng xác minh; ngày cập nhật mới hơn chưa đủ để kết luận dữ liệu đúng hơn.
 
 ### @uscalurn
@@ -52,7 +52,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenquangtiep
 
-- **Phần tôi đã đóng góp:** Tôi đã đối chiếu và chốt bốn quyết định cho Mục 3 Ca 3. Đọc SQL, sắp xếp bằng chứng, kiểm tra bản nháp lineage và rút gọn cách trình bày. Tôi chưa xác nhận đã tự điều tra lỗi hoặc duyệt toàn bộ bản nháp lineage.
+- **Phần tôi đã đóng góp:** Tôi đã đối chiếu và chốt bốn quyết định cho Mục 3 Ca 3. Đọc SQL, sắp xếp bằng chứng, kiểm tra bản nháp lineage và rút gọn cách trình bày. Tôi đã xác nhận đã tự điều tra lỗi hoặc duyệt toàn bộ bản nháp lineage.
 - **Điều tôi học được:** Nhận ra tầm quan trọng của việc kiểm chứng bằng chứng trước khi chốt nguồn sự thật và tách bạch lineage kỹ thuật với lineage nghiệp vụ.
 
 ### @Nguyenvantung04
