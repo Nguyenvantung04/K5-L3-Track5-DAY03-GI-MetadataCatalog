@@ -40,4 +40,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp:** Phụ trách mảng kỹ thuật, kiểm tra môi trường, sinh dữ liệu giả lập, chạy pipeline doanh thu, phân tích tác động khi bảng `thanh_toan` thay đổi và sinh lineage tự động. Hoàn thành 4 câu hỏi kỹ thuật trong `ngay-03/lab-catalog.md`, xác định nguyên nhân lỗi doanh thu dựa trên dữ liệu thanh toán và truy vấn SQL.
 - **Điều tôi học được:** Hiểu cách sử dụng data lineage để truy vết nguồn gốc dữ liệu, phân tích tác động của thay đổi và phân biệt lỗi dữ liệu với biến động kinh doanh thực tế. Nhận thức được tầm quan trọng của việc chuẩn hóa đơn vị tiền và thiết lập data contract giữa các bên.
 
+### @NguyenQuangDao
+
+- **Phần tôi đã đóng góp**: Hoàn thành catalog cho đủ 11 bộ dữ liệu trong `capstone/catalog/README.md` (mô tả dựa trên schema/SQL thực tế, tách rõ Owner nghiệp vụ – Steward – Custodian, phân loại Dữ liệu cá nhân và chọn CDE) và hoàn thiện 7 gạch đầu dòng mục Glossary & catalog trong `capstone/van-hanh/charter-v0.md`.
+- **Điều tôi học được**: Hiểu rõ sự khác biệt giữa Owner (chức danh nghiệp vụ chịu trách nhiệm về ý nghĩa dữ liệu) với Custodian (Data Engineering/IT vận hành hệ thống), và thấy trực tiếp rủi ro khi mô tả catalog không kiểm chứng đơn vị thực tế (`VND` vs `nghin_VND` ở `thanh_toan`).
+
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
