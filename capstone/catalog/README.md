@@ -13,16 +13,16 @@ Quy tắc, kiểm tra tự động sẽ báo lỗi nếu sai:
 
 | Bộ dữ liệu | Mô tả | Owner | Steward | Custodian | Dữ liệu cá nhân | CDE | Nguồn tạo ra |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| su_kien_ung_dung | | | | | | | Ứng dụng đặt xe |
-| chuyen_di | | | | | | | Ứng dụng đặt xe |
-| thanh_toan | | | | | | | Hệ thống thanh toán |
-| stg_chuyen_di | | | | | | | du-lieu/sql/01_stg_chuyen_di.sql |
-| stg_thanh_toan | | | | | | | du-lieu/sql/02_stg_thanh_toan.sql |
-| doanh_thu_theo_kenh | | | | | | | du-lieu/sql/03_doanh_thu_theo_kenh.sql |
-| dashboard_doanh_thu | | | | | | | du-lieu/sql/04_dashboard_doanh_thu.sql |
-| phan_bo_ngan_sach | | | | | | | du-lieu/sql/05_phan_bo_ngan_sach.sql |
-| tai_xe_ung_dung | | | | | Có | | Ứng dụng tài xế |
-| tai_xe_ho_so | | | | | Có | | Nhóm Quản lý tài xế |
-| tai_xe_thanh_toan | | | | | Có | | Hệ thống thanh toán |
+| su_kien_ung_dung |  |  |  |  |  |  | Ứng dụng đặt xe |
+| chuyen_di |  |  |  |  |  |  | Ứng dụng đặt xe |
+| thanh_toan |  |  |  |  |  |  | Hệ thống thanh toán |
+| stg_chuyen_di |  |  |  |  |  |  | du-lieu/sql/01_stg_chuyen_di.sql |
+| stg_thanh_toan |  |  |  |  |  |  | du-lieu/sql/02_stg_thanh_toan.sql |
+| doanh_thu_theo_kenh |  |  |  |  |  |  | du-lieu/sql/03_doanh_thu_theo_kenh.sql |
+| dashboard_doanh_thu |  |  |  |  |  |  | du-lieu/sql/04_dashboard_doanh_thu.sql |
+| phan_bo_ngan_sach |  |  |  |  |  |  | du-lieu/sql/05_phan_bo_ngan_sach.sql |
+| tai_xe_ung_dung | Hồ sơ tài xế do tài xế tự khai trên ứng dụng; có bản ghi trùng mã `-B` |  |  | Data Engineering | Có | | Ứng dụng tài xế |
+| tai_xe_ho_so | Hồ sơ tài xế đã đối chiếu giấy tờ |  |  | Data Engineering | Có | | Nhóm Quản lý tài xế |
+| tai_xe_thanh_toan | Thông tin nhận tiền của tài xế trong hệ thống thanh toán |  |  | Data Engineering | Có | | Hệ thống thanh toán |
 
 Cột CDE: ghi tên các cột là phần tử dữ liệu trọng yếu (sai thì ảnh hưởng lớn, hoặc vào báo cáo quan trọng), ví dụ `gia_cuoc_vnd`.
