@@ -27,9 +27,9 @@
 
 | Tiêu chí | Điểm | Ghi chú |
 | --- | --- | --- |
-| Thuật ngữ đủ ba thành phần | | |
-| Người duyệt đúng tầng | | |
-| Catalog có owner nghiệp vụ | | |
-| Lineage và lỗi | | |
-| Hợp đồng kiểm tra được | | |
-| Tổng | 0/100 | |
+| Thuật ngữ đủ ba thành phần | 20 | Cả hai thuật ngữ ("Chuyến hoàn thành", "Doanh thu theo kênh") có đủ sự kiện, khoảng thời gian và hệ thống nguồn. |
+| Người duyệt đúng tầng | 20 | Thuật ngữ dùng chung nhiều khối do một chức danh nghiệp vụ đúng tầng ký duyệt (Chủ tịch hội đồng dữ liệu), không ghi "hội đồng" hay DE. |
+| Catalog có owner nghiệp vụ | 20 | Đủ bảng dữ liệu có owner là chức danh nghiệp vụ; tách bạch owner, steward, custodian và cột dữ liệu cá nhân. |
+| Lineage và lỗi | 20 | Đủ 7 cạnh thật, phân biệt được dao động thật và lỗi dữ liệu (`HK02`, `don_vi = nghin_VND`) kèm bằng chứng truy từ pipeline. |
+| Hợp đồng kiểm tra được | 20 | Hợp đồng bảng `chuyen_di` có đủ đơn vị tiền (`VND`), ngưỡng chất lượng bằng số và số ngày báo trước (`14 ngày`). |
+| Tổng | 100/100 | Quan sát viên (@Nguyenvantung04) tự soát trước khi chốt nộp. |
