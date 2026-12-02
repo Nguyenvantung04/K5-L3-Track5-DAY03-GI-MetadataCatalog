@@ -27,6 +27,7 @@ flowchart LR
 
 ## So với lineage vẽ tay
 
-> Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
-
--
+- Lineage vẽ tay có 7 cạnh, trong khi lineage tự động có 6 cạnh.
+- Cạnh khác biệt là `su_kien_ung_dung → chuyen_di`, chỉ xuất hiện trong lineage vẽ tay.
+- Nguyên nhân: công cụ `lineage.py` chỉ phân tích các file SQL trong `du-lieu/sql/0*.sql`, không đọc các quan hệ nghiệp vụ ngoài SQL được mô tả trong hồ sơ ca.
+- Sáu cạnh còn lại hoàn toàn khớp giữa hai sơ đồ.

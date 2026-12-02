@@ -42,8 +42,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @uscalurn
 
-- **Phần tôi đã đóng góp:** Phụ trách mảng kỹ thuật, kiểm tra môi trường, sinh dữ liệu giả lập, chạy pipeline doanh thu, phân tích tác động khi bảng `thanh_toan` thay đổi và sinh lineage tự động. Hoàn thành 4 câu hỏi kỹ thuật trong `ngay-03/lab-catalog.md`, xác định nguyên nhân lỗi doanh thu dựa trên dữ liệu thanh toán và truy vấn SQL.
-- **Điều tôi học được:** Hiểu cách sử dụng data lineage để truy vết nguồn gốc dữ liệu, phân tích tác động của thay đổi và phân biệt lỗi dữ liệu với biến động kinh doanh thực tế. Nhận thức được tầm quan trọng của việc chuẩn hóa đơn vị tiền và thiết lập data contract giữa các bên.
+- **Phần tôi đã đóng góp:** Phụ trách toàn bộ mảng kỹ thuật, kiểm tra môi trường, sinh dữ liệu giả lập, chạy pipeline doanh thu và hoàn thành 4 câu hỏi kỹ thuật trong `ngay-03/lab-catalog.md`. Kiểm chứng lỗi đơn vị tiền trên 67 bản ghi của đối tác HK02, phân tích tác động đến 4 bộ dữ liệu phía sau, sinh lineage tự động và đối chiếu với lineage vẽ tay, giải thích sự khác biệt giữa hai sơ đồ.
+- **Điều tôi học được:** Hiểu cách sử dụng data lineage để truy vết nguồn gốc dữ liệu, phân tích tác động của thay đổi và phân biệt lỗi dữ liệu với biến động kinh doanh thực tế. Hiểu được giới hạn của lineage tự động và tầm quan trọng của việc chuẩn hóa đơn vị tiền, thiết lập data contract giữa các bên.
 
 ### @NguyenQuangDao
 
