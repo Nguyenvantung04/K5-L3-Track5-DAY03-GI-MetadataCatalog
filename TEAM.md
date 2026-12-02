@@ -9,12 +9,12 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | @uscalurn | Nguyễn Minh Nhân | 2A202603723 | Kỹ thuật | Chạy `check_setup.py`, `tao_du_lieu.py`, `chay_pipeline.py`, `lineage.py --tac-dong thanh_toan`; trả lời 4 câu kỹ thuật trong `ngay-03/lab-catalog.md`; sinh `capstone/catalog/lineage-tu-dong.md` (`--ghi`) và ghi khác biệt với bản vẽ tay. |
-| 2 | @BSFactor | Nguyễn Nam Khánh | 2A202603871 | Nghiệp vụ (Ca 3) | Phụ trách Mục 1 & 2 trong `ngay-03/ca-3-du-lieu-chu.md` (lỗi chặn ở đâu + nguồn sự thật); viết thuật ngữ trong `capstone/thuat-ngu.md`. |
-| 3 | @nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Nghiệp vụ (Ca 3) | Phụ trách Mục 3 trong `ngay-03/ca-3-du-lieu-chu.md` (Golden Record tài xế Nguyễn Văn An) và vẽ/phân tích tác động trong `capstone/catalog/lineage-doanh-thu-theo-kenh.md`. |
-| 4 | @NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Nghiệp vụ | Lập Catalog 11 bộ dữ liệu trong `capstone/catalog/README.md` (owner nghiệp vụ, steward, custodian, dữ liệu cá nhân, CDE) và điền mục Glossary & catalog trong `capstone/van-hanh/charter-v0.md`. |
-| 5 | @phamtuan2xx3-alt | Phạm Quang Tuấn | 2A202603824 | Nghiệp vụ (Ca 3) | Phụ trách Mục 4 trong `ngay-03/ca-3-du-lieu-chu.md` (5 cam kết Data Contract), viết `capstone/catalog/hop-dong-chuyen-di.md` và `capstone/catalog/golden-record-tai-xe.md`. |
-| 6 | @Nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | Quan sát viên & Tổng hợp | Tổng hợp `ngay-03/ca-3-du-lieu-chu.md`, chấm phiếu quan sát viên 10 điểm trong `ngay-03/lab-catalog.md`, cập nhật dòng Metadata trong `capstone/van-hanh/muc-truong-thanh.md`, chạy `python -m labkit` và push lên fork. |
+| 1 | @uscalurn | | | Kỹ thuật | Chạy `check_setup.py`, `tao_du_lieu.py`, `chay_pipeline.py`, `lineage.py --tac-dong thanh_toan`; trả lời 4 câu kỹ thuật trong `ngay-03/lab-catalog.md`; sinh `capstone/catalog/lineage-tu-dong.md` (`--ghi`) và ghi khác biệt với bản vẽ tay. |
+| 2 | @BSFactor | | | Nghiệp vụ (Ca 3) | Phụ trách Mục 1 & 2 trong `ngay-03/ca-3-du-lieu-chu.md` (lỗi chặn ở đâu + nguồn sự thật); viết thuật ngữ trong `capstone/thuat-ngu.md`. |
+| 3 | @nguyenquangtiep | | | Nghiệp vụ (Ca 3) | Phụ trách Mục 3 trong `ngay-03/ca-3-du-lieu-chu.md` (Golden Record tài xế Nguyễn Văn An) và vẽ/phân tích tác động trong `capstone/catalog/lineage-doanh-thu-theo-kenh.md`. |
+| 4 | @NguyenQuangDao | | | Nghiệp vụ | Lập Catalog 11 bộ dữ liệu trong `capstone/catalog/README.md` (owner nghiệp vụ, steward, custodian, dữ liệu cá nhân, CDE) và điền mục Glossary & catalog trong `capstone/van-hanh/charter-v0.md`. |
+| 5 | @phamtuan2xx3-alt | | | Nghiệp vụ (Ca 3) | Phụ trách Mục 4 trong `ngay-03/ca-3-du-lieu-chu.md` (5 cam kết Data Contract), viết `capstone/catalog/hop-dong-chuyen-di.md` và `capstone/catalog/golden-record-tai-xe.md`. |
+| 6 | @Nguyenvantung04 | | | Quan sát viên & Tổng hợp | Tổng hợp `ngay-03/ca-3-du-lieu-chu.md`, chấm phiếu quan sát viên 10 điểm trong `ngay-03/lab-catalog.md`, cập nhật dòng Metadata trong `capstone/van-hanh/muc-truong-thanh.md`, chạy `python -m labkit` và push lên fork. |
 
 ## Vai trong ba ca
 
@@ -30,9 +30,9 @@ Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (đ
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
-### @ten-github
+### @phamtuan2xx3-alt
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp:** Tôi phụ trách Mục 4 Ca 3 về năm cam kết Data Contract, xây dựng bản nháp hợp đồng dữ liệu `chuyen_di` và quy tắc golden record tài xế với sự hỗ trợ của AI. Nội dung gồm ngưỡng chất lượng và cách đo, thông báo thay đổi, chọn nguồn khi dữ liệu mâu thuẫn và xử lý bản ghi trùng; các đề xuất đang chờ nhóm duyệt.
+- **Điều tôi học được:** Data Contract cần ghi rõ đơn vị, ngưỡng bằng số và cách kiểm tra để bên tạo và bên dùng hiểu cùng một cam kết. Golden record cần chọn nguồn theo từng trường và bằng chứng xác minh; ngày cập nhật mới hơn chưa đủ để kết luận dữ liệu đúng hơn.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
