@@ -6,10 +6,12 @@ Mọi tên trong sơ đồ phải có một dòng trong catalog (`README.md`).
 
 ```mermaid
 flowchart LR
+
 ```
 
 | Bước | Bộ dữ liệu | Phép biến đổi | Có thể làm đổi con số? | Đổi thì ai phải được báo |
 | --- | --- | --- | --- | --- |
+
 
 ## Phân tích tác động
 
@@ -19,7 +21,7 @@ Người phải được báo trước: (chưa chọn).
 
 ## Kết quả của mảng kỹ thuật
 
--
+- Mức giảm 18,9% của kênh doi_tac trong tuần 23–29/11/2026 là do lỗi dữ liệu. Mức giảm 18,4% của kênh doanh_nghiep trong tuần 16–22/11/2026 phù hợp với dao động kinh doanh thực tế khi số chuyến giảm từ 205 xuống 172. Bằng chứng: bảng thanh_toan có 67 bản ghi của đối tác HK02 sử dụng đơn vị nghin_VND trong tuần 23–29/11/2026. Tuy nhiên, file 03_doanh_thu_theo_kenh.sql sử dụng SUM(t.so_tien) mà không quy đổi nghin_VND sang VND, khiến doanh thu được ghi nhận thấp hơn thực tế.
 
 ## So với lineage tự động
 
