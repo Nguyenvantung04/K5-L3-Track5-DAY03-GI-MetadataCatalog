@@ -10,16 +10,16 @@
 
 | Lỗi | Lẽ ra phải chặn ở bước nào, bằng quy tắc gì |
 | --- | --- |
-| Inch thay vì cm | Chặn **lúc nhà cung cấp gửi & lúc nhập SAP**: bắt buộc trường `don_vi = 'cm'` và kiểm tra giá trị nằm trong ngưỡng hợp lý của ngành hàng. |
-| Sai thứ tự dài · rộng · cao | Chặn **lúc nhà cung cấp gửi & lúc nhập SAP**: tách 3 cột rõ tên (`chieu_dai_cm`, `chieu_rong_cm`, `chieu_cao_cm`) theo Data Contract thay vì gộp 1 chuỗi. |
-| Sai đơn vị tiền | Chặn **lúc nhập SAP**: áp danh sách giá trị cố định (enum), chỉ chấp nhận mã tiền tệ `CAD` (hoặc `VND` với CaseCo), từ chối mọi mã khác. |
-| Dữ liệu giả để "cho qua" | Chặn **lúc nhập & nghiệm thu trước go-live**: cấm giá trị placeholder (`TBD`, `N/A`, `0`, `9999`) ở các trường bắt buộc và quét xóa toàn bộ bản ghi test trước khi mở hệ thống. |
+| Inch thay vì cm | Kiểm khi nhận hồ sơ nhà cung cấp, trước khi nhập SAP. Yêu cầu khai báo đơn vị gốc, chuyển inch sang cm khi đơn vị được xác nhận và đối chiếu với thông số hoặc mẫu đo. Giữ lại hồ sơ thiếu đơn vị hoặc có số đo bất thường để xác minh. |
+| Sai thứ tự dài · rộng · cao | Kiểm ở bước ánh xạ dữ liệu nhà cung cấp sang SAP. Dùng ba trường có tên và quy ước đo rõ ràng, đối chiếu từng trường với thông số gốc để phát hiện trường hợp điền đúng kiểu số nhưng sai vị trí. |
+| Sai đơn vị tiền | Kiểm khi nhập giá vào SAP. Yêu cầu mã tiền tệ, đối chiếu với báo giá và tách rõ tiền gốc với tiền đã quy đổi. Chặn khi thiếu mã, mã không khớp hoặc thiếu căn cứ quy đổi. |
+| Dữ liệu giả để "cho qua" | Chặn khi duyệt hồ sơ trước khi phát hành. Trường bắt buộc chưa có bằng chứng thì giữ hồ sơ ở trạng thái chờ xác minh. Tách dữ liệu thử khỏi dữ liệu vận hành. |
 
 ## 2. Nguồn sự thật
 
 > "Nguồn sự thật" cho một sản phẩm (hoặc một tài xế ở CaseCo) nghĩa là gì? Một hai câu.
 
-- Là **bản ghi vàng (Golden Record)** — tập giá trị chuẩn đã được kiểm chứng và thống nhất dùng chung cho toàn công ty khi dữ liệu nằm rải rác ở nhiều hệ thống. Mỗi trường dữ liệu chủ có một **quy tắc chọn nguồn (survivorship rule)** riêng để xác định hệ thống nào thắng khi xảy ra mâu thuẫn.
+- Nguồn sự thật là nguồn được giao thẩm quyền xác nhận giá trị của từng trường, chẳng hạn hồ sơ đã xác minh cho tên pháp lý. Bản ghi vàng là kết quả tổng hợp các giá trị được chọn từ những nguồn đó theo quy tắc xử lý mâu thuẫn.
 
 ## 3. Áp vào CaseCo: tài xế Nguyễn Văn An
 
