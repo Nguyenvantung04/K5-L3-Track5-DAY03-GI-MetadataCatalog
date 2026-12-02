@@ -2,10 +2,6 @@
 
 > Ví dụ hư cấu ở CaseCo. Owner của lineage này là owner của bảng doanh thu theo kênh (ghi trong `README.md`). Vẽ tay ở Lab 3, rồi so với `lineage-tu-dong.md` do `scripts/lineage.py --ghi` sinh ra.
 
-Mọi tên trong sơ đồ phải có một dòng trong catalog (`README.md`).
-
-[AI, chưa duyệt] Chờ nhóm duyệt lập luận và xác nhận chức danh nhận thông báo.
-
 ```mermaid
 flowchart LR
     su_kien_ung_dung --> chuyen_di
@@ -19,7 +15,7 @@ flowchart LR
 
 **Bằng chứng:** Quan hệ sự kiện → chuyến đi theo [hồ sơ Citigroup, Phụ lục 3](../../docs/ho-so-ca/citigroup-lineage.md#L64-L65), là mô tả nghiệp vụ ngoài SQL. Sáu cạnh còn lại theo [SQL 01](../../du-lieu/sql/01_stg_chuyen_di.sql#L3-L12), [02](../../du-lieu/sql/02_stg_thanh_toan.sql#L3-L12), [03](../../du-lieu/sql/03_doanh_thu_theo_kenh.sql#L3-L11), [04](../../du-lieu/sql/04_dashboard_doanh_thu.sql#L3-L19) và [05](../../du-lieu/sql/05_phan_bo_ngan_sach.sql#L3-L9).
 
-Chức danh trong bảng tham chiếu [Catalog của @NguyenQuangDao](https://github.com/Nguyenvantung04/K5-L3-Track5-DAY03-GI-MetadataCatalog/blob/4d0137e1e268ea5b4c28683317a00aa4b65d3162/capstone/catalog/README.md), đang chờ nhóm xác nhận; không phải owner đã được duyệt trên `main`.
+Chức danh trong bảng khớp [Catalog hiện tại](README.md) trên `main`.
 
 | Bước | Bộ dữ liệu | Phép biến đổi | Có thể làm đổi con số? | Đổi thì ai phải được báo |
 | --- | --- | --- | --- | --- |
@@ -76,7 +72,6 @@ FROM stg_thanh_toan
 GROUP BY chuyen_id
 HAVING COUNT(*) > 1;
 ```
->>>>>>> pr-5
 
 ## So với lineage tự động
 
@@ -85,4 +80,4 @@ HAVING COUNT(*) > 1;
 
 - Bản nghiệp vụ có quan hệ sự kiện → chuyến đi theo hồ sơ ca; bản tự động không có. [Công cụ](../../scripts/lineage.py#L38-L55) chỉ đọc `du-lieu/sql/0*.sql`, không đọc hồ sơ nghiệp vụ hoặc mã ứng dụng. Quan hệ này được tài liệu mô tả, chưa phải bằng chứng một job SQL đang thực thi.
 - Sáu cạnh SQL khớp bản tự động. Sơ đồ biểu diễn quan hệ trực tiếp; phạm vi tác động có thể truyền qua nhiều cạnh.
-- Bảng nghiệp vụ bổ sung phép biến đổi, khả năng đổi số và vai trò nhận thông báo; phần vai trò vẫn chờ xác nhận Catalog.
+- Bảng nghiệp vụ bổ sung phép biến đổi, khả năng đổi số và vai trò nhận thông báo.

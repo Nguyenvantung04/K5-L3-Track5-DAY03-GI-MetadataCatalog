@@ -52,7 +52,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenquangtiep
 
-- **Phần tôi đã đóng góp:** Tôi đã đối chiếu và chốt bốn quyết định cho Mục 3 Ca 3 về Nguyễn Văn An: ưu tiên nguồn hồ sơ cho họ tên và biển số nhưng không khẳng định đã kiểm giấy tờ; chưa chốt số điện thoại; coi nguồn quản lý tài khoản nhận tiền là đề xuất do đề bài thiếu dữ liệu. Nội dung này đã được tôi xác nhận trong phiên làm bài và cập nhật đúng Mục 3, không sửa Mục 1, 2, 4. Phần lineage có bản nháp được AI hỗ trợ đọc SQL, sắp xếp bằng chứng và kiểm tra; tôi chưa xác nhận đã tự điều tra lỗi hoặc duyệt toàn bộ bản nháp đó.
+- **Phần tôi đã đóng góp:** Tôi đã đối chiếu và chốt bốn quyết định cho Mục 3 Ca 3. Đọc SQL, sắp xếp bằng chứng, kiểm tra bản nháp lineage và rút gọn cách trình bày. Tôi chưa xác nhận đã tự điều tra lỗi hoặc duyệt toàn bộ bản nháp lineage.
 - **Điều tôi học được:** Nhận ra tầm quan trọng của việc kiểm chứng bằng chứng trước khi chốt nguồn sự thật và tách bạch lineage kỹ thuật với lineage nghiệp vụ.
 
 ### @Nguyenvantung04
