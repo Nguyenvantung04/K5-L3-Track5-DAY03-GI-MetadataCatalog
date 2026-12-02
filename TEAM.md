@@ -9,12 +9,12 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | @uscalurn | Nguyễn Minh Nhân | 2A202603723 | Kỹ thuật | Chạy pipeline, `lineage.py --tac-dong thanh_toan`, trả lời 4 câu kỹ thuật trong `ngay-03/lab-catalog.md`, sinh `capstone/catalog/lineage-tu-dong.md` (`--ghi`) và ghi mục so sánh với lineage vẽ tay. |
-| 2 | @BSFactor | Nguyễn Nam Khánh | 2A202603871 | Nghiệp vụ | Viết 2 thuật ngữ đầu tiên trong `capstone/thuat-ngu.md`, điền `ngay-03/ca-1-thuat-ngu.md`; trước Ngày 4 mở rộng lên ít nhất 10 thuật ngữ. |
-| 3 | @nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Nghiệp vụ | Vẽ lineage và phân tích tác động trong `capstone/catalog/lineage-doanh-thu-theo-kenh.md`, điền `ngay-03/ca-2-lineage.md`; hoàn thiện mục so sánh với lineage tự động. |
-| 4 | @NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Nghiệp vụ | Lập Catalog 11 bộ dữ liệu trong `capstone/catalog/README.md`; rà soát đủ 11 dòng và điền mục Glossary & catalog trong `capstone/van-hanh/charter-v0.md`. |
-| 5 | @phamtuan2xx3-alt | Phạm Quang Tuấn | 2A202603824 | Nghiệp vụ | Viết hợp đồng dữ liệu `chuyen_di` trong `capstone/catalog/hop-dong-chuyen-di.md`, điền `ngay-03/ca-3-du-lieu-chu.md`; trước Ngày 4 viết `capstone/catalog/golden-record-tai-xe.md`. |
-| 6 | @Nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | Quan sát viên | Điền `TEAM.md`, chấm phiếu quan sát viên 10 điểm trong `ngay-03/lab-catalog.md`, cập nhật dòng Metadata trong `capstone/van-hanh/muc-truong-thanh.md`, chạy `labkit` và push lên fork. |
+| 1 | @uscalurn | Nguyễn Minh Nhân | 2A202603723 | Kỹ thuật | Chạy `check_setup.py`, `tao_du_lieu.py`, `chay_pipeline.py`, `lineage.py --tac-dong thanh_toan`; trả lời 4 câu kỹ thuật trong `ngay-03/lab-catalog.md`; sinh `capstone/catalog/lineage-tu-dong.md` (`--ghi`) và ghi khác biệt với bản vẽ tay. |
+| 2 | @BSFactor | Nguyễn Nam Khánh | 2A202603871 | Nghiệp vụ (Ca 3) | Phụ trách Mục 1 & 2 trong `ngay-03/ca-3-du-lieu-chu.md` (lỗi chặn ở đâu + nguồn sự thật); viết thuật ngữ trong `capstone/thuat-ngu.md`. |
+| 3 | @nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Nghiệp vụ (Ca 3) | Phụ trách Mục 3 trong `ngay-03/ca-3-du-lieu-chu.md` (Golden Record tài xế Nguyễn Văn An) và vẽ/phân tích tác động trong `capstone/catalog/lineage-doanh-thu-theo-kenh.md`. |
+| 4 | @NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Nghiệp vụ | Lập Catalog 11 bộ dữ liệu trong `capstone/catalog/README.md` (owner nghiệp vụ, steward, custodian, dữ liệu cá nhân, CDE) và điền mục Glossary & catalog trong `capstone/van-hanh/charter-v0.md`. |
+| 5 | @phamtuan2xx3-alt | Phạm Quang Tuấn | 2A202603824 | Nghiệp vụ (Ca 3) | Phụ trách Mục 4 trong `ngay-03/ca-3-du-lieu-chu.md` (5 cam kết Data Contract), viết `capstone/catalog/hop-dong-chuyen-di.md` và `capstone/catalog/golden-record-tai-xe.md`. |
+| 6 | @Nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | Quan sát viên & Tổng hợp | Tổng hợp `ngay-03/ca-3-du-lieu-chu.md`, chấm phiếu quan sát viên 10 điểm trong `ngay-03/lab-catalog.md`, cập nhật dòng Metadata trong `capstone/van-hanh/muc-truong-thanh.md`, chạy `python -m labkit` và push lên fork. |
 
 ## Vai trong ba ca
 
@@ -24,7 +24,7 @@ Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (đ
 |---|---|---|---|---|
 | Ca 1 · PHE | | | | |
 | Ca 2 · Citigroup | | | | |
-| Ca 3 · Target Canada | | | | |
+| Ca 3 · Target Canada | @BSFactor | @Nguyenvantung04 | @nguyenquangtiep | @phamtuan2xx3-alt |
 
 ## INDIVIDUAL
 
